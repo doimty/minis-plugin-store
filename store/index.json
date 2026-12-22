@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "opencode-zen-free",
+      "package": "@magpie-community/opencode-zen-free-auth",
+      "name": "OpenCode Zen Free",
+      "providerIDs": [
+        "opencode-zen-free"
+      ],
+      "summary": {
+        "en": "OpenCode Zen free models through the public credential.",
+        "zh": "通过公开凭据使用 OpenCode Zen 免费模型。"
+      },
+      "icon": "https://opencode.ai/favicon-v3.ico",
+      "license": "MIT",
+      "version": "0.1.35",
+      "npmIntegrity": "sha512-rPVt6VZKSLBmGiu6s6SGiXxQxVRui/hDzjc/s1FDr0UK0/xpkp2WONrYK+WP+/V2nqVrpnp0m9TCJw0E4ddSGA==",
+      "sha256": "f7d7938777de4516980847c3721475c73df2cd9130a72a273859791f008a553c",
+      "size": 48922,
+      "bundleURL": "https://github.com/doimty/minis-plugin-store/releases/download/opencode-zen-free-v0.1.35/plugin.js",
+      "requiredHostCapabilities": [
+        "abort",
+        "crypto.hash",
+        "crypto.random",
+        "fetch",
+        "fetch.stream",
+        "fs.scoped",
+        "text.encoding"
+      ],
+      "supported": true,
+      "reason": null
+    }
+  ]
+}

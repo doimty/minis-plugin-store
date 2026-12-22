@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "opencode-zen-free",
+      "package": "@magpie-community/opencode-zen-free-auth",
+      "version": "0.1.35",
+      "name": "OpenCode Zen Free",
+      "providerIDs": ["opencode-zen-free"],
+      "summary": {
+        "en": "OpenCode Zen free models through the public credential.",
+        "zh": "通过公开凭据使用 OpenCode Zen 免费模型。"
+      }
+    }
+  ]
+}
